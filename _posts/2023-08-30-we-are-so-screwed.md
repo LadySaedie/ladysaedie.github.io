@@ -40,4 +40,7 @@ The Milky Way and Andromeda galaxies collide, forming Milkomeda. The Solar Syste
 The Sun shrinks into a tiny white dwarf, twinkling brightly before going out.
 
 **Year 10** \
-There won't be much left of our Solar System in ten years, just a few cold, dark rocks drifting aimlessly about in space.
+There won't be much left of our Solar System in ten years, just a few cold, dark rocks drifting aimlessly about in space.  
+<hr>
+
+*(See also: "[Unimaginable Illimitability](https://ladysaedie.github.io/posts/unimaginable-illimitability/)"))*
