@@ -12,7 +12,7 @@ image:
   path: /assets/img/unimaginable-illimitability.jpg
   alt: "Mind-bogglingly big."  
 ---
-<br><br>
+<br>
 There's a wonderful poem by e.e.cummings called, 'I thank You God.' In the poem he celebrates his spiritual awakening and the boundless wonder of creation as '...illimitably earth...', and later in the poem he describes God as '...unimaginable You.' That got me thinking.  
 
 The universe is big. It's so big that we actually need a new word to describe how big it is. Big is too small. Unimaginable illimitability is better. I will try to explain.  
