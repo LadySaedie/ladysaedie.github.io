@@ -12,8 +12,7 @@ image:
   path: /assets/img/strangers.jpg
   alt: "Strangers trading truths"
 ---
-<br><br>
-
+<br>
 On a bus,  
 Unburdening, trading truths  
 And in their telling, for a moment,  
@@ -22,5 +21,4 @@ Forgetting our blanketing pain.
 Alighting lighter  
 She went that way and I, this  
 Both restored.  
-  
 <hr>
