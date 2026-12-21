@@ -19,9 +19,11 @@ The universe is big. It's so big that we actually need a new word to describe ho
 
 Imagine that you could shrink our entire solar system (the Sun and planets - however many you think there are) down to the size of, say, a tennis ball. The Sun is at the centre of the ball and Pluto is orbiting through the fuzzy yellow stuff on the surface. Even at that scale, our nearest major galaxy, the Andromeda galaxy, would be about a third of the way to the moon. Imagine travelling from the middle of our tennis ball to a point one third of the way to the Moon in a spaceship smaller than a single atom! Unimaginable illimitability works both ways!  
 
-Andromeda is so bewilderingly far away from us that even if we could travel at the speed of light, it would still take us two and a half million years to get there. And keep in mind that we'd only be going to the house next door! Imagine how far we'd have to travel to visit our neighbours on the other side of the street, or in the next county!  
+Andromeda is so bewilderingly far away from us that even if we could travel at the speed of light, it would still take us two and a half million years to get there.  
 
-And here's the funny thing: Andromeda is rushing to meet us at an insane speed, but it's so far away that it'll only pop by in billions of years' time. So I wouldn't put the kettle on just yet.  
+At the scale of the tennis ball, and traveling at the scaled-down speed of light in our subatomic spaceship, it would take nearly six hours just to get to the fuzzy yellow layer from near the centre. Then nearly a week to travel a single metre. A kilometre would take almost twenty years, and it'd take nearly two thousand years to travel just a hundred kilometres, and we would still have 133,900 kilometers to go before our subatomic spaceship got to Andromeda! Keep in mind that the Andromeda galaxy is only our next-door neighbour, galactically speaking. Imagine how long it would take us to get to our galactic neighbours on the other side of the street, or in the next county! And all this is at the speed of light which we're hopelessly nowhere near getting to!
+
+Here's one more wrinkle: Andromeda is hurtling through space towards us, but it's so very far away that it'll only pop by in billions of years' time. So I wouldn't put the kettle on just yet.  
 
 The universe is illimitable, unimaginably illimitable.  
 <hr>
