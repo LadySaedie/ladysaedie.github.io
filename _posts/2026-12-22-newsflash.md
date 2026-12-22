@@ -63,7 +63,7 @@ The closing instruction,
 
 seems to operate on two levels. 
 
-In broadcasting parlance, 'stay tuned' promises further developments. Within the religious context, however, it acquires another significance. To remain 'tuned' is to keep one's attention upon the essential message, resisting the competing signals that threaten to obscure it or draw you away from it. The familiar distractions of Christmas are never mentioned, but their presence is implied in the call to listen more carefully. The phrase also suggests that the announcement is not merely a report of something accomplished long ago. Its implications remain relevant, and the listener is invited to consider what follows.
+In broadcasting parlance, 'stay tuned' promises further developments. Within the religious context, however, it acquires another significance. To remain 'tuned' is to keep one's attention upon the essential message, resisting the competing signals that threaten to obscure it or draw one away from it. The familiar distractions of Christmas are never mentioned, but their presence is implied in the call to listen more carefully. The phrase also suggests that the announcement is not merely a report of something accomplished long ago. Its implications remain relevant, and the listener is invited to consider what follows.
 
 ### An Overall Impression
 
