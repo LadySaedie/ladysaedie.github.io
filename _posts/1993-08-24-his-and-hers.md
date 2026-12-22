@@ -1,7 +1,7 @@
 ---
 title: "His And Hers"
 description: Not towels.
-date: 2008-09-26
+date: 1993-08-24
 last_modified_at: 2025-04-26
 categories: [Fiction, Absurd]
 tags: [restaurant, french, smells, difference]
