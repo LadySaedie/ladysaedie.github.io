@@ -1,6 +1,6 @@
 ---
 title: "Three At A Bus Stop"
-date: 2008-01-13
+date: 2002-01-15
 last_modified_at: 2025-04-20
 description: An experiment in writing the absurd.
 categories: [Fiction, Absurd]
@@ -9,6 +9,9 @@ image:
   path: /assets/img/bus-stop.png
   alt: "Waiting For The No. 6 Bus"
 ---
+<!--
+Originally called 'Lout'
+-->
 
 “The number 6 is always late on Thursdays,” muttered Mrs Nel Gardner under her breath in perfect English to no one in particular as she peered down the street willing the bus to magically appear and rescue her from this horrible weekly ordeal. With a shiver of her shoulders she resigned herself to waiting in the queue with the other two.
 
