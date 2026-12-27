@@ -19,7 +19,6 @@ This is ignored
 *I wrote this piece around Christmas 2000, when I was 42 and apparently convinced that I was already halfway through my life. I was also rather more religious in those days and, it seems, I wasn’t terribly impressed with my performance back then either. Reading it now, a full quarter century later, I have decided to leave my little poem alone, making only a minor correction here and there. It is, after all, a half-baked poem about a half-baked life, and I am enjoying the irony in that, even now.* <br>
 <br>
 <br>
-<span style="display: block; font-size: 1.1em; font-weight: bold; line-height: 1.1; margin-left: 2em;">
 I am, I suspect, <br>
 half way through my life already <br>
 And I have not done <br>
@@ -38,5 +37,4 @@ Apostasy, not apostolate. <br>
 <br>
 I apologise. <br>
 I want to begin again. <br>
-</span>
 <hr>
