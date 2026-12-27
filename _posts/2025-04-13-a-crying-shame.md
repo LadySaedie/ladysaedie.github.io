@@ -1,6 +1,6 @@
 ---
 title: "A Crying Shame"
-date: 2011-04-30
+date: 2007-01-17
 last_modified_at: 2025-04-22
 description: Trauma on Day One. A True Story.
 categories: [Autobiographical, Child]
