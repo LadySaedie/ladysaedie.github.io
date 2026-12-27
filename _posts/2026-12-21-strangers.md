@@ -12,10 +12,9 @@ image:
   path: /assets/img/strangers.jpg
   alt: "Strangers trading truths"
 ---
-{::comment}
-This should be ignored
-{:/comment}
-
+<!--
+This is ignored
+-->
 On a bus,  
 Unburdening, trading truths  
 And in their telling, for a moment,  
