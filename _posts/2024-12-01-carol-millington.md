@@ -1,6 +1,6 @@
 ---
 title: "Carol Millington"
-date: 2024-12-01
+date: 2008-06-10
 last_modified_at: 2026-03-14
 description: A True Story
 categories: [Autobiographical, Teenager]

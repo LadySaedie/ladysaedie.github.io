@@ -3,7 +3,7 @@ title: "For Heaven's Sake"
 description: A reflection on guilt and forgivenees before heaven. I wrote this piece many, many years ago but I can no longer find the date. So, I guessed around 2011.
 date: 2011-12-08
 last_modified_at: 2025-11-04T00:00+02:00
-categories: [Fiction, Musings]
+categories: [Religious, Personal]
 tags: [death, life, forgiveness, purgatory, humility, love, satisfaction, crowd]
 excerpt: Imagine, for a minute, what it would be like to be dead...
 pin: false
