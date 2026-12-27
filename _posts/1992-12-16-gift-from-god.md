@@ -3,7 +3,7 @@ title: "Gift From God"
 description: Childbirth from a father's perspective. A true story.
 date: 1992-12-16
 last_modified_at: 2026-09-27
-categories: [Autobiography, Adult]  
+categories: [Autobiographical, Adult]  
 tags: [birth, matthew, fatherhood, childirth, family, faith, daddy]  
 published: true
 pin: false
